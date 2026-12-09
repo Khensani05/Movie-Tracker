@@ -5,6 +5,8 @@ using movieAPI.Repositories;
 using movieAPI.Services;
 using System.Threading.Channels;
 
+
+//controller to authorize users and generate JWT token for them
 namespace movieAPI.Controllers
 {
     [Route("api/auth")]
